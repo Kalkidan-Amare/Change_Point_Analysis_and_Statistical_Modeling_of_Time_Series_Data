@@ -1,0 +1,16 @@
+Date,Event_Short,Event_Description,Category,Impact
+1990-08-02,Gulf War,Iraq invades Kuwait triggering the Gulf War and oil supply disruption,Geopolitical,Price spike from $18 to $40
+1997-07-01,Asian Crisis,Asian financial crisis reduces oil demand significantly,Economic,Price drop to below $10
+2001-09-11,9/11 Attacks,September 11 terrorist attacks on the United States,Geopolitical,Sharp temporary decline then recovery
+2003-03-20,Iraq Invasion,US-led invasion of Iraq disrupts Middle East oil supply,Geopolitical,Price surge due to supply fears
+2008-07-11,2008 Peak,Oil reaches all-time high of $147 amid speculation and demand,Economic,Record prices followed by crash
+2008-09-15,Financial Crisis,Lehman Brothers collapse triggers global financial crisis,Economic,Price crashed from $147 to $36
+2011-02-15,Arab Spring,Political upheaval across Middle East and North Africa,Geopolitical,Prices rose above $120
+2012-07-01,Iran Sanctions,EU and US impose oil embargo on Iran,Sanctions,Reduced supply pushed prices up
+2014-11-27,OPEC No Cut,OPEC decides not to cut production despite oversupply,OPEC,Price crashed from $115 to below $30
+2016-01-16,Iran Sanctions Lifted,Nuclear deal lifts Iran sanctions increasing oil supply,Sanctions,Further price decline to $27
+2016-11-30,OPEC Cut Deal,OPEC agrees to cut production by 1.2M barrels/day,OPEC,Price recovery from $45 to $65
+2018-05-08,US Iran Sanctions,US withdraws from Iran nuclear deal reimposing sanctions,Sanctions,Price increase to $80
+2020-03-06,OPEC Price War,Saudi-Russia price war collapses OPEC+ agreement,OPEC,Price crashed to historic lows
+2020-03-11,COVID-19 Pandemic,WHO declares COVID-19 a global pandemic,Pandemic,Demand destruction prices fell to $20
+2022-02-24,Russia-Ukraine War,Russia invades Ukraine disrupting energy markets,Geopolitical,Price surged above $120
